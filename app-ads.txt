@@ -168,6 +168,7 @@ zetaglobal.net, 525, RESELLER
 zmaticoo.com, 5135195, RESELLER
 
 # ironSource Exchange (LevelPlay)
+ironsrc.com, 714355, DIRECT
 media.net, 8CUH2L333, RESELLER
 sharethrough.com, 3817, RESELLER, d53b998a7bd4ecd2
 playdigo.com, 1956, RESELLER
